@@ -1,0 +1,14 @@
+# Core app (EAR baseline + dashboard). Ranges, not pins: check `pip list` in your .venv first
+# and only install what is missing. TensorFlow is NOT here - see requirements-cnn.txt.
+opencv-python>=4.8
+mediapipe>=0.10
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+Pillow>=10.0          # needed by the Tkinter camera panel
+SpeechRecognition>=3.10
+PyAudio>=0.2.13       # microphone access (prebuilt wheels exist for Python 3.11 on Windows)
+pyttsx3>=2.90         # offline text-to-speech
+pyserial>=3.5         # optional: ESP32 LEDs

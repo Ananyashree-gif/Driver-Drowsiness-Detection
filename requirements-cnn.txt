@@ -1,0 +1,4 @@
+# OPTIONAL - only needed to TRAIN or RUN the CNN model. The EAR app works without it.
+# Tip: use a separate virtual environment (python -m venv .venv-cnn) so TensorFlow's NumPy
+# requirement cannot break the main .venv. Then also: pip install -r requirements.txt
+tensorflow>=2.16,<2.20
